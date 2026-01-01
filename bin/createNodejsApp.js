@@ -41,7 +41,7 @@ if (process.argv.length < 3) {
 const ownPath = process.cwd();
 const folderName = process.argv[2];
 const appPath = path.join(ownPath, folderName);
-const repo = 'https://github.com/akshay-invennico/server-development.git';
+const repo = 'https://github.com/vivekmakwana114/kushagro-backend.git';
 
 // Check if directory already exists
 try {

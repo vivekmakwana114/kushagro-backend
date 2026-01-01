@@ -1,5 +1,5 @@
 {
-  "name": "server-development",
+  "name": "kushagro-backend",
   "version": "1.6.0",
   "description": "Create a Node.js app for building production-ready RESTful APIs using Express, by running one command",
   "bin": "bin/createNodejsApp.js",
